@@ -21,7 +21,8 @@
 
 通过管理员账号admin:admin登录可查看到平台中内置4中角色：管理员、课程专家、教师、学生。
 
-![](image/图3-1-1.png)
+
+![image](https://user-images.githubusercontent.com/45061487/220811807-bbd03bc7-3848-4ae1-a6cf-81e5fa33dd05.png)
 
 图3-1-1
 
@@ -29,11 +30,11 @@
 
 用户管理可查询、新建用户。
 
-![](image/图3-2-1.png)
+![image](https://user-images.githubusercontent.com/45061487/220812032-1f4b16c7-80ef-4c05-8647-a032100fd934.png)
 
 图3-2-1
 
-![](image/图3-2-2.png)
+![图3-2-2](https://user-images.githubusercontent.com/45061487/220812049-7ca3bd2c-82e0-46b0-9c50-7eb4d29222cd.png)
 
 图3-2-2
 
@@ -45,7 +46,7 @@
 
 查看个人信息包括：姓名、学号、头像、学校、专业、手机号、邮箱 ，如图4-1。
 
-![](image/图4-1.png)
+![图4-1](https://user-images.githubusercontent.com/45061487/220812063-99aed0b3-2792-449f-8689-91b5631c0af0.png)
 
 图4-1
 
@@ -53,7 +54,7 @@
 
 用于修改个人密码。如图4-2。
 
-![](image/图4-2.png)
+![图4-2](https://user-images.githubusercontent.com/45061487/220812074-4b4a4e6f-9405-497e-abfe-cdbdaa6fd7a7.png)
 
 图4-2
 
@@ -64,8 +65,7 @@
 ## 课程模板列表
 
 课程专家角色人员登录后，显示我创建的课程模板和其他课程模板（他人创建的课程模板）如图5-1。
-
-![](image/图5-1.png)
+![图5-1](https://user-images.githubusercontent.com/45061487/220812089-8d29e4fc-67aa-4f57-93b3-4329a8c5d793.png)
 
 图5-1
 
@@ -73,13 +73,13 @@
 
 点击创建课程模板后输入课程模板名称新建课程模板，如图5-2-1。
 
-![](image/图5-2-1.png)
+![图5-2-1](https://user-images.githubusercontent.com/45061487/220812096-3b907a10-93dd-4bbd-97ad-d0e65a3caaa8.png)
 
 图5-2-1
 
 点击我创建的课程模板进入课程模板编辑页面进行再次编辑，如图5-2-2。
 
-![](image/图5-2-2.png)
+![图5-2-2](https://user-images.githubusercontent.com/45061487/220812106-ab79c801-188e-493f-bf93-b7344a2f34be.png)
 
 图5-2-2
 
@@ -95,7 +95,7 @@
 
 显示我的班级（未开始、进行中、已结束）。
 
-![](image/图6-1.png)
+![图6-1](https://user-images.githubusercontent.com/45061487/220812111-6c5bde8b-fe11-4ac2-935e-59a68cf1ba1c.png)
 
 图6-1
 
@@ -105,19 +105,19 @@
 
 通过新开班级新建自己的班级。
 
-![](image/图6-2-1.png)
+![图6-2-1](https://user-images.githubusercontent.com/45061487/220812128-c7336201-da09-4f49-b563-9e1f3abb89b6.png)
 
 图6-2-1
 
 点击下一步进入班级编辑页面完善班级信息，如图6-2-2.
 
-![](image/图6-2-2.png)
+![图6-2-2](https://user-images.githubusercontent.com/45061487/220812147-92d6df83-b7eb-41bc-ae51-f38c7dfcbede.png)
 
 图6-2-2
 
 学生：通过学生界面在该班级下添加学生，如图6-2-3。
 
-![](image/图6-2-3.png)
+![图6-2-3](https://user-images.githubusercontent.com/45061487/220812155-db4f0ecd-d87f-4086-ab34-0ed9287b0713.png)
 
 图6-2-3
 
@@ -144,8 +144,7 @@
 选择封面：可修改该课程的封面。
 
 如图7-1。
-
-![](image/图7-1.png)
+![图7-1](https://user-images.githubusercontent.com/45061487/220812165-0a435d1a-704a-4424-b931-aedc953e622e.png)
 
 图7-1
 
@@ -155,7 +154,7 @@
 
 显示章节目录列表，目录左侧显示该章节下的任务点，如图8-1。
 
-![](image/图8-1.png)
+![图8-1](https://user-images.githubusercontent.com/45061487/220812169-20bfe81a-dbae-485a-9aec-af053919d648.png)
 
 图8-1
 
@@ -165,7 +164,7 @@
 
 点击发布按钮进行发布和隐藏，如图8-2。
 
-![](image/图8-2.png)
+![图8-2](https://user-images.githubusercontent.com/45061487/220812179-fcd9e3ad-3fcf-4f42-944c-40726ba4331e.png)
 
 图8-2
 
@@ -179,13 +178,13 @@
 
 该章节下每个任务点的所有学生的完成情况。
 
-![](image/图8-3-1-1.png)
+![图8-3-1-1](https://user-images.githubusercontent.com/45061487/220812188-c403aa93-c6aa-4f43-8dbd-0e89f477cfa3.png)
 
 图8-3-1-1
 
 查看：查看该任务点下每个学生的完成情况,如图8-3-1-2。
 
-![](image/图8-3-1-2.png)
+![图8-3-1-2](https://user-images.githubusercontent.com/45061487/220812194-c6ad9f1c-c3cb-4927-9f8b-ed1d63864ff5.png)
 
 图8-3-1-2
 
@@ -193,21 +192,20 @@
 
 该章节下每个学生所有任务点的完成情况。
 
-![](image/图8-3-2-1.png)
+![图8-3-2-1](https://user-images.githubusercontent.com/45061487/220812208-e0b09daf-b568-487b-b2de-800c04df6861.png)
 
 图8-3-2-1
 
 查看：查看该学生每个任务点的完成情况，如图8-3-2-2。
 
-![](image/图8-3-2-2.png)
+![图8-3-2-2](https://user-images.githubusercontent.com/45061487/220812212-ff7ad88e-944f-49fa-ab5d-4fa8337a1dd3.png)
 
 图8-3-2-2
 
 ## 编辑章节
 
 对章节信息进行编辑修改，如图8-4-1。
-
-![](image/图8-4-1.png)
+![图8-4-1](https://user-images.githubusercontent.com/45061487/220812223-2dcc6bfa-233b-4ca3-9147-8d08fae14270.png)
 
 图8-4-1
 
@@ -218,8 +216,7 @@
 #### 编辑
 
 对目录名称进行重命名，如图8-4-1-1。
-
-![](image/图8-4-1-1.png)
+![图8-4-1-1](https://user-images.githubusercontent.com/45061487/220812229-af7da5e2-f390-4048-bd08-72c74729dde9.png)
 
 图8-4-1-1
 
@@ -227,7 +224,7 @@
 
 删除目录及目录内容如图8-4-1-2。
 
-![](image/图8-4-1-2.png)
+![图8-4-1-2](https://user-images.githubusercontent.com/45061487/220812241-e717883e-2734-402b-b84e-bf649bf8c597.png)
 
 图8-4-1-2
 
@@ -237,7 +234,7 @@
 
 ，如图8-4-2。
 
-![](image/图8-4-2.png)
+![图8-4-2](https://user-images.githubusercontent.com/45061487/220812251-b4ad8d40-18fb-4e9e-b365-258e23926039.png)
 
 图8-4-2
 
@@ -245,7 +242,7 @@
 
 同级目录可进行移动修改排列顺序，如图8-4-3。
 
-![](image/图8-4-3.png)
+![图8-4-3](https://user-images.githubusercontent.com/45061487/220812320-cbd3367d-15b4-4476-aeec-26ba2e0c6859.png)
 
 图8-4-3
 
@@ -255,7 +252,7 @@
 
 任务点：视频可作为学生学习的任务点，默认选中，选中后学生端会作为任务点完成学习。如图8-4-4。
 
-![](image/图8-4-4.png)
+![图8-4-4](https://user-images.githubusercontent.com/45061487/220812332-e92a78b5-a004-414b-962c-fbfcab48a784.png)
 
 图8-4-4
 
@@ -267,7 +264,7 @@
 
 预览编辑后的内容，如图8-4-6。
 
-![](image/图8-4-6.png)
+![图8-4-6](https://user-images.githubusercontent.com/45061487/220812349-b37dacd5-8de6-460d-bccb-883f43cd792e.png)
 
 图8-4-6
 
@@ -287,7 +284,7 @@
 
 如图9-1。
 
-![](image/图9-1.png)
+![图9-1](https://user-images.githubusercontent.com/45061487/220812361-a2fc099a-7372-40cf-b120-e83372a7b34a.png)
 
 图9-1
 
@@ -297,7 +294,7 @@
 
 显示该课程下所有的习题，如图10-1。
 
-![](image/图10-1.png)
+![图10-1](https://user-images.githubusercontent.com/45061487/220812371-74f37d0f-a2c0-457b-814b-b33b062020ed.png)
 
 图10-1
 
@@ -312,7 +309,7 @@
 
 新建文件夹可对题目进行归类。
 
-![](image/图10-2.png)
+![图10-2](https://user-images.githubusercontent.com/45061487/220812383-448f4f72-0863-4d83-a9bc-dc413112cda9.png)
 
 图10-2
 
@@ -324,27 +321,25 @@
 
 点击创建题目，通过头部题型切换创建6种题型（单选题、多选题、判断题、填空题、简答题、sql编程题）
 
-![](image/图10-4-1.png)
+![图10-4-1](https://user-images.githubusercontent.com/45061487/220812396-fc9bae31-c579-4338-a0bb-33fc0c334039.png)
 
 图10-4-1
 
-![](image/图10-4-2.png)
+![图10-4-2](https://user-images.githubusercontent.com/45061487/220812404-acb817a7-7719-4321-848b-c547cc958d5b.png)
 
 图10-4-2
 
-![](image/图10-4-3.png)
+![图10-4-3](https://user-images.githubusercontent.com/45061487/220812413-a2c946e9-9dde-48ee-a687-9a52c76f651d.png)
 
 图10-4-3
-
-![](image/图10-4-4.png)
+![图10-4-4](https://user-images.githubusercontent.com/45061487/220812419-68f197f2-1fd7-4ae2-bf8a-1e40e16d9841.png)
 
 图10-4-4
-
-![](image/图10-4-5.png)
+![图10-4-5](https://user-images.githubusercontent.com/45061487/220812424-eee992d0-7084-4798-8493-bb5bceca47ca.png)
 
 图10-4-5
 
-![](image/图10-4-6.png)
+![图10-4-6](https://user-images.githubusercontent.com/45061487/220812428-08cccca6-0aee-4a17-b26c-0852d5fdf560.png)
 
 图10-4-6
 
@@ -354,7 +349,7 @@
 
 关联知识点：该题目关联的知识点点击后选择知识点后确定即可，如图10-4-7.
 
-![](image/图10-4-7.png)
+![图10-4-7](https://user-images.githubusercontent.com/45061487/220812437-6c6e484c-1401-459e-b8f8-f4ca1d908c46.png)
 
 图10-4-7
 
@@ -382,7 +377,7 @@ Sql题目的初始化。
 
 导入场景：通过导入保存场景
 
-![](image/图10-5-1.png)
+![图10-5-1](https://user-images.githubusercontent.com/45061487/220812451-2812aee9-7bf3-4c51-89de-de27af1ee299.png)
 
 图10-5-1
 
@@ -394,7 +389,7 @@ Sql题目的初始化。
 
 显示作业模板列表，如图11-1-1。
 
-![](image/图11-1-1.png)
+![图11-1-1](https://user-images.githubusercontent.com/45061487/220812460-e1edd8ca-fcad-4a31-a6dc-59260b465138.png)
 
 图11-1-1
 
@@ -402,15 +397,14 @@ Sql题目的初始化。
 
 点击发布选择发布对象、作业发布时间段、是否允许补交、防作弊设置、评分设置，点击发布发布完成。
 
-![](image/图11-1-1-1.png)
-
+![图11-1-1-1](https://user-images.githubusercontent.com/45061487/220812468-8a914838-8f1c-4c5a-b25e-26eea7489a2a.png)
 图11-1-1-1
 
 #### 移动到
 
 可移动作业模板到文件夹中，进行归类图11-1-1-2。
 
-![](image/图11-1-1-2.png)
+![图11-1-1-2](https://user-images.githubusercontent.com/45061487/220812477-19ff59ac-1be8-498b-84d9-08c2e1844f1d.png)
 
 图11-1-1-2
 
@@ -418,7 +412,7 @@ Sql题目的初始化。
 
 可复制作业模板自己的作业模板，再进行编辑修改。
 
-![](image/图11-1-1-3.png)
+![图11-1-1-3](https://user-images.githubusercontent.com/45061487/220812491-e1073022-eda3-4900-8d25-6169c2761aa0.png)
 
 图11-1-1-3
 
@@ -438,7 +432,7 @@ Sql题目的初始化。
 
 不按题型归类，按照加入题目的先后顺序排序。
 
-![](image/图11-1-2-1.png)
+![图11-1-2-1](https://user-images.githubusercontent.com/45061487/220812507-47061d7c-3e47-4a84-8706-fd263a8f88b7.png)
 
 图11-1-2-1
 
@@ -446,7 +440,7 @@ Sql题目的初始化。
 
 点击从题库中选题，显示该课程下的题库列表，可通过勾选选中题目，选中过的题目不可再次选中
 
-![](image/图11-1-2-2.png)
+![图11-1-2-2](https://user-images.githubusercontent.com/45061487/220812517-77273200-dbe7-41c7-9143-01d7e17e2499.png)
 
 图11-1-2-2
 
@@ -456,11 +450,11 @@ Sql题目的初始化。
 
 选题完成后左侧显示题目列表、题目数量、题目总分，按题型分类的显示每种题型的习题数量和分数。
 
-![](image/图11-1-2-3-1.png)
+![图11-1-2-3-1](https://user-images.githubusercontent.com/45061487/220812526-02202969-b973-497a-9499-0ca67209658f.png)
 
 图11-1-2-3-1
 
-![](image/图11-1-2-3-2.png)
+![图11-1-2-3-2](https://user-images.githubusercontent.com/45061487/220812533-80ada762-2a33-484e-be91-4b42e3e998a9.png)
 
 图11-1-2-3-2
 
@@ -468,7 +462,7 @@ Sql题目的初始化。
 
 选中左侧列表后，右侧显示该题目的具体信息。
 
-![](image/图11-1-2-4.png)
+![图11-1-2-4](https://user-images.githubusercontent.com/45061487/220812544-d9af6478-fb42-49ea-b548-c3f0a883c9ff.png)
 
 图11-1-2-4
 
@@ -476,7 +470,7 @@ Sql题目的初始化。
 
 可编辑题目的信息，修改题目分数，点击完成，保存题目。
 
-![](image/图11-1-2-5.png)
+![图11-1-2-5](https://user-images.githubusercontent.com/45061487/220812558-0388e2bc-9bb6-46dc-95f8-16c86adbf152.png)
 
 图11-1-2-5
 
@@ -484,7 +478,7 @@ Sql题目的初始化。
 
 新建文件夹用于作业模板归类
 
-![](image/图11-1-3.png)
+![图11-1-3](https://user-images.githubusercontent.com/45061487/220812582-47710aa4-4e02-4b08-bcc3-79388eea19d3.png)
 
 图11-1-3
 
@@ -492,7 +486,7 @@ Sql题目的初始化。
 
 根据作业模板名称检索作业模板
 
-![](image/图11-1-4.png)
+![图11-1-4](https://user-images.githubusercontent.com/45061487/220812589-c6d1fc9b-f979-4107-b5fa-f1bc7e1364a6.png)
 
 图11-1-4
 
@@ -502,7 +496,7 @@ Sql题目的初始化。
 
 显示发布过的作业列表
 
-![](image/图11-2-1.png)
+![图11-2-1](https://user-images.githubusercontent.com/45061487/220812600-45df3cad-21e8-4527-bae9-66e1f9aaab46.png)
 
 图11-2-1
 
@@ -510,7 +504,7 @@ Sql题目的初始化。
 
 用于修改发布时的发布设置
 
-![](image/图11-2-2.png)
+![图11-2-2](https://user-images.githubusercontent.com/45061487/220812610-73f395d3-8279-4716-8a20-f2b6e0e16e9a.png)
 
 图11-2-2
 
@@ -524,11 +518,10 @@ Sql题目的初始化。
 
 批阅时显示已交、未交的批阅列表
 
-![](image/图11-2-4-1-1.png)
+![图11-2-4-1-1](https://user-images.githubusercontent.com/45061487/220812616-8ee90f81-12cf-4d15-93c3-c68f297219e3.png)
 
 图11-2-4-1-1
-
-![](image/图11-2-4-1-2.png)
+![图11-2-4-1-2](https://user-images.githubusercontent.com/45061487/220812622-c34521fa-5b27-43b4-b762-4a463bb5e644.png)
 
 图11-2-4-1-2
 
@@ -536,13 +529,13 @@ Sql题目的初始化。
 
 查看:查看该学生的具体答题情况和得分情况。
 
-![](image/图11-2-4-2-1.png)
+![图11-2-4-2-1](https://user-images.githubusercontent.com/45061487/220812638-7e04d568-9dad-4a57-952d-d40157f946bb.png)
 
 图11-2-4-2-1
 
 批阅:对学生作业进行批阅，可修改题目对错和题目得分以及题目总分，可对作业进行打回操作如图11-2-4-2-2
 
-![](image/图11-2-4-2-2.png)
+![图11-2-4-2-2](https://user-images.githubusercontent.com/45061487/220812646-f64e59fe-5520-43ff-a548-c88055d51df7.png)
 
 图11-2-4-2-2
 
@@ -550,7 +543,7 @@ Sql题目的初始化。
 
 加时：对未提交的作业，教师端可对单独一个学生进行加时操作，延长作答时间。
 
-![](image/图11-2-4-3.png)
+![图11-2-4-3](https://user-images.githubusercontent.com/45061487/220812652-ce09710d-cc1b-445b-97c8-71593e6c23cf.png)
 
 图11-2-4-3
 
@@ -566,7 +559,7 @@ Sql题目的初始化。
 
 已打回：显示被老师打回的作业。
 
-![](image/图11-3-1.png)
+![图11-3-1](https://user-images.githubusercontent.com/45061487/220812667-1c0e102f-81c0-400b-8fa1-4128655319db.png)
 
 图11-3-1
 
@@ -574,7 +567,7 @@ Sql题目的初始化。
 
 显示答题页面和已作答过的答案信息
 
-![](image/图11-3-2.png)
+![图11-3-2](https://user-images.githubusercontent.com/45061487/220812679-8b165b78-8cfc-46d4-b406-275ad115eba1.png)
 
 图11-3-2
 
@@ -590,6 +583,6 @@ Sql题目的初始化。
 
 提交过不可重复提交的习题、批阅过的习题、过期的作业显示作业详情页面
 
-![](image/图11-3-3.png)
+![图11-3-3](https://user-images.githubusercontent.com/45061487/220812692-4e9a1b6c-1176-485d-8364-6dece9ab53d6.png)
 
 图11-3-3
